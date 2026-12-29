@@ -1,0 +1,9 @@
+README.md
+requirements.txt
+data/WA_Fn-UseC_-HR-Employee-Attrition.csv
+src/train_model.py
+results/evaluation_summary.csv
+results/metrics_and_model.json
+results/test_predictions.csv
+figures/confusion_matrix.svg
+figures/roc_curve.svg
