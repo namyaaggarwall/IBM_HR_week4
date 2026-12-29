@@ -1,0 +1,16 @@
+Metric,Value
+n_total,1470
+n_train,1176
+n_test,294
+train_attrition_rate,0.16156462585034015
+test_attrition_rate,0.1598639455782313
+accuracy,0.8503401360544217
+precision,1.0
+recall,0.06382978723404255
+specificity,1.0
+f1,0.12
+roc_auc,0.7536394176931691
+tn,247
+fp,0
+fn,44
+tp,3
